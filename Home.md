@@ -12,6 +12,6 @@ Marioneto provides alternative functionality (logging, messaging, operational su
 # Features
 
 * **Remote logging** - Marioneto provides a logging utility for JavaScript code running inside the keyer.  Events are sent over WebSockets for collection.
-* **Remote procedure call** over WebSockets - Remotely trigger/execute JavaScript functions over WebSockets.
+* **Remote procedure call** over WebSockets - Marioneto provides an API for JavaScript code running inside the keyer to receive notifications/events over WebSockets.
 * **Keepalive** and **Watchdog** - Monitor the status of your browser-based keyer remotely.
 * **Feature reporting** - Marioneto supports the [callbacks](https://github.com/kc5nra/obs-browser#JS_Bindings) found in the obs-browser plugin.
